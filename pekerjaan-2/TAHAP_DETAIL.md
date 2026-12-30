@@ -152,3 +152,10 @@ bukan menebak.
   dari pilihan, pasangan emailnya disimpan sebagai arsip dan
   diperingatkan bila nomor itu dibuat lagi. Hanya satu pekerjaan
   berjalan pada satu waktu, dengan potret daftar saat mulai.
+- Keputusan anata: sebelum memilih 4 pilihan nomor, anata wajib memilih
+  dulu "Periksa ulang" atau "Sudah sesuai". "Sudah sesuai" artinya anata
+  tidak mengotak-atik clone sejak sinkron terakhir dari pekerjaan
+  sebelumnya, jadi catatan bersama dipercaya dan pemindaian dilewati.
+  "Periksa ulang" memindai Clone App dan menyinkronkan catatan.
+  Empat pilihan nomor terkunci sampai salah satu dipilih. Verifikasi
+  saat bekerja tetap jalan sebagai pengaman bila keadaan ternyata beda.
