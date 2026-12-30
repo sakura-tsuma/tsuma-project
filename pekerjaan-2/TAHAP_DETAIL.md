@@ -72,3 +72,41 @@ mencoba mengisinya.
   - Tombol kiri "Batal" [106,754][353,850], pusat [230,802], terang
   - Tombol kanan "Setuju" [367,754][614,850], pusat [490,802], biru
 - Keputusan Batal/Setuju menunggu bimbingan anata.
+- Keputusan anata: dialog kebijakan layanan/privasi dijawab "Setuju"
+  (tombol kanan biru). Aturan tahap ini untuk Tsuma 2.
+
+## Tahap 3 — Dialog kebijakan dijawab "Setuju"
+- Tombol "Setuju" terverifikasi resource-id dialog_confirm, clickable,
+  [367,754][614,850], pusat [490,802]. Dalam ~4 detik dialog tertutup
+  dan halaman login VMOS Cloud menetap, tanpa splash/loading/izin lain.
+- Halaman login (paket aplikasi com.geniuscloud.overseasplatform di
+  dalam stub virtualisasi), latar putih, logo VMOS biru di tengah atas,
+  bola panel 妻 [0,89][89,179], satu node scrollable:
+  - "english" [537,104][620,132] clickable, pemilih bahasa kanan atas
+  - "VMOS Cloud" [233,493][486,543], subjudul "Kontrol cerdas cloud
+    global" [228,561][492,588]
+  - Kolom email "Masukkan alamat email Anda" [40,661][680,753],
+    pusat [360,707]
+  - Tombol biru "MASUK / DAFTAR" [40,781][680,861], pusat [360,821],
+    lencana "Hadiah Pengguna Baru" [481,781][680,814] di kanan atasnya
+  - Baris persetujuan perjanjian/kebijakan [40,889][720,941],
+    checkbox sudah tercentang (checked=true)
+  - "Masuk dengan Google" [53,997][347,1037] dan "Masuk dengan
+    Facebook" [373,997][667,1037]
+  - "Hubungi Layanan Pelanggan" [220,1167][535,1194]
+  - Tidak ada kolom kata sandi/dialog lain di tahap ini.
+
+## Aturan adaptasi alur (keputusan anata, berlaku semua pekerjaan)
+Tsuma 2 tidak boleh kaku mengikuti urutan halaman. Contoh dialog izin
+notifikasi di awal: bila tidak muncul, dia menunggu sebentar untuk
+memastikan dialog itu hanya terlambat/delay; bila tetap tidak ada, dia
+lanjut ke alur berikutnya tanpa error dan tanpa bingung. Bila dialog
+yang sama muncul di alur/tahap lain, dia mengenalinya dan melakukan
+tindakan yang sudah diajarkan (izin notifikasi -> "Nanti saja";
+kebijakan layanan/privasi -> "Setuju"), lalu kembali melanjutkan alur
+utama dari titik terakhir yang terverifikasi.
+Rancangan: mesin keadaan mengenali layar dari tanda-tandanya, bukan
+nomor urut; dialog yang dikenal ditangani lapisan penyela di tahap
+mana pun; tahap opsional punya masa tunggu wajar lalu dilewati;
+dialog tak dikenal membuat dia berhenti menunggu keputusan anata,
+bukan menebak.
