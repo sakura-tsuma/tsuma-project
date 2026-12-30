@@ -277,3 +277,11 @@ bukan menebak.
   izin notifikasi "Nanti saja" -> kebijakan "Setuju" -> isi email ->
   Kembali tutup keyboard -> "MASUK / DAFTAR" -> isi kata sandi ->
   Kembali tutup keyboard -> "MASUK" -> halaman utama akun = selesai.
+- Koreksi anata soal verifikasi berhasil: beberapa detik sesudah klik
+  "MASUK", Tsuma 2 memverifikasi halaman email/kata sandi sudah
+  berubah/hilang. Halaman sesudah masuk TIDAK dijadikan patokan acuan
+  karena selalu berubah-ubah (promo dan isi lain) sehingga sulit.
+  Berhasil = halaman login/kata sandi hilang dan tidak kembali dalam
+  masa tunggu, tanpa error/captcha/kode. Gagal = tetap di halaman kata
+  sandi dengan pesan error, atau muncul captcha/kode; dia berhenti
+  menunggu anata, tidak mengklik ulang membabi buta.
