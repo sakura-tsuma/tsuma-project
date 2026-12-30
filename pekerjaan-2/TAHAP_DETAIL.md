@@ -141,3 +141,14 @@ bukan menebak.
   bagian pilihan lain tidak ditampilkan. Mengganti pilihan langsung
   mengubah bagian email mengikuti pilihan itu, pasangan nomor-email
   yang sudah diisi tetap tersimpan.
+- Keputusan anata: keadaan clone bisa berubah karena anata menambah/
+  menghapus sendiri, sehingga bisa tidak sinkron dengan Pekerjaan 1.
+  Rancangan: satu catatan clone bersama untuk semua pekerjaan (nomor
+  terdeteksi, tertinggi, bolong, waktu periksa); setiap halaman dibuka
+  dan setiap pekerjaan dimulai, Tsuma 2 memindai ulang keadaan
+  sebenarnya dan menyinkronkan catatan bersama itu, memberi tahu
+  perubahannya. Pekerjaan 1 membuat nomor baru -> Pekerjaan 2 langsung
+  melihatnya (emailnya masih kosong). Nomor dihapus manual -> hilang
+  dari pilihan, pasangan emailnya disimpan sebagai arsip dan
+  diperingatkan bila nomor itu dibuat lagi. Hanya satu pekerjaan
+  berjalan pada satu waktu, dengan potret daftar saat mulai.
