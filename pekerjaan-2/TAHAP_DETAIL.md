@@ -180,3 +180,8 @@ bukan menebak.
   khusus nomor clone itu secara otomatis, lalu memverifikasi teks
   yang terbaca sama persis sebelum lanjut. Posisi kolom dicari dari
   teks/batas saat itu, bukan koordinat mati.
+- Keputusan anata: kata sandi hanya satu, anata akan mengirim berkas
+  berisi kata sandi itu untuk ditanam di Tsuma 2; Tsuma 2 menempelnya
+  otomatis saat tahap isi kata sandi. Kata sandi tidak pernah masuk
+  chat, catatan, Git, atau GitHub; disimpan terenkripsi di penyimpanan
+  aman aplikasi dan ditampilkan tersamar saja.
