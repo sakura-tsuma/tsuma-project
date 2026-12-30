@@ -159,3 +159,8 @@ bukan menebak.
   "Periksa ulang" memindai Clone App dan menyinkronkan catatan.
   Empat pilihan nomor terkunci sampai salah satu dipilih. Verifikasi
   saat bekerja tetap jalan sebagai pengaman bila keadaan ternyata beda.
+- Keputusan anata: pilihan 4 "Semua nomor" memakai SATU kolom email
+  saja yang otomatis menampung berapa pun, format satu email per baris.
+  Baris dibagikan urut ke semua nomor terdeteksi dari terkecil;
+  jumlah baris harus sama dengan jumlah nomor, kelebihan/kekurangan
+  diperingatkan, dan pasangan nomor-email ditampilkan untuk diperiksa.
