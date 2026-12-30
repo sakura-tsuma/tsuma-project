@@ -167,3 +167,10 @@ bukan menebak.
 - Keputusan anata: verifikasi format email hanya dari tanda "@" dan
   ".com" saja. Email dianggap siap bila mengandung "@" dan berakhiran
   ".com"; tidak ada pemeriksaan format lain yang menghalangi Mulai.
+- Keputusan anata: Pekerjaan 2 sinkron dengan tab-tab bawah Tsuma.
+  Tab Pekerjaan menampilkan kartu dan status terakhir Pekerjaan 2;
+  tab Clone memakai catatan clone bersama yang sama (nomor, bolong,
+  waktu periksa, status dan email tersamar per nomor); tab Riwayat
+  menyaring catatan Pekerjaan 2 dan lognya; tab Catatan tetap titipan
+  anata; panel melayang dan pengaturan (tema, romaji/arti, kecepatan)
+  berlaku sama untuk Pekerjaan 2.
