@@ -174,3 +174,9 @@ bukan menebak.
   menyaring catatan Pekerjaan 2 dan lognya; tab Catatan tetap titipan
   anata; panel melayang dan pengaturan (tema, romaji/arti, kecepatan)
   berlaku sama untuk Pekerjaan 2.
+- Tahap isi email: Tsuma 2 mengenali halaman login dari tandanya
+  (judul VMOS Cloud, kolom "Masukkan alamat email Anda", tombol
+  "MASUK / DAFTAR"), mengetuk kolomnya, menempel/mengisikan email
+  khusus nomor clone itu secara otomatis, lalu memverifikasi teks
+  yang terbaca sama persis sebelum lanjut. Posisi kolom dicari dari
+  teks/batas saat itu, bukan koordinat mati.
