@@ -135,3 +135,9 @@ bukan menebak.
   email nomor terpilih yang kurang/belum terisi atau formatnya salah.
   Tsuma 2 menyebut nomor mana yang belum siap; nomor yang tidak mau
   dikerjakan cukup dibatalkan pilihannya.
+- Keputusan anata: halaman Pekerjaan 2 fokus pada pilihan yang dipilih.
+  Empat pilihan (Satu nomor, Rentang nomor, Pilihan bebas, Semua nomor);
+  bagian isian email dan kontrol yang tampil hanya milik pilihan aktif,
+  bagian pilihan lain tidak ditampilkan. Mengganti pilihan langsung
+  mengubah bagian email mengikuti pilihan itu, pasangan nomor-email
+  yang sudah diisi tetap tersimpan.
