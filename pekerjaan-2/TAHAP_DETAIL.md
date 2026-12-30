@@ -122,3 +122,7 @@ bukan menebak.
 - Keputusan anata: kata-kata Jepang tetap ada di Pekerjaan 2 seperti
   Tsuma sekarang: sapaan menurut waktu, kutipan Jepang yang berganti,
   romaji dan arti mengikuti pengaturan, termasuk di halaman pekerjaan.
+- Keputusan anata: halaman Pekerjaan 2 punya kolom untuk anata mengisi
+  email yang akan dimasukkan Tsuma 2 ke kolom email halaman login
+  VMOS Cloud. Email disimpan lokal, divalidasi formatnya, diisi
+  otomatis lalu diverifikasi terbaca benar sebelum lanjut.
