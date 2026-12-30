@@ -19,3 +19,5 @@
 - Tsuma asli dilanjutkan, bukan diganti; Tsuma 2 berdampingan.
 - Pekerjaan 2 tetap seperti rancangan anata.
 - Basic tidak masuk target pekerjaan mana pun.
+
+- JDK 17 terpasang dan terverifikasi di komputer pembangunan.
