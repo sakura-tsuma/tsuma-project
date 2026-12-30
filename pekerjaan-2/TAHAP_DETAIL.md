@@ -131,3 +131,7 @@ bukan menebak.
   sesuai ke clone bernomor itu, memverifikasi terbaca benar, dan
   mencatat statusnya per nomor. Nomor tanpa email membuat dia berhenti
   bertanya, bukan memakai email nomor lain.
+- Aturan anata: tombol Mulai Pekerjaan 2 belum bisa ditekan bila ada
+  email nomor terpilih yang kurang/belum terisi atau formatnya salah.
+  Tsuma 2 menyebut nomor mana yang belum siap; nomor yang tidak mau
+  dikerjakan cukup dibatalkan pilihannya.
