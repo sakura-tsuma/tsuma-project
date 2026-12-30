@@ -241,3 +241,17 @@ bukan menebak.
   [546,62][692,146], bola panel 妻 [0,178][120,298]. Keyboard tertutup,
   tanpa dialog, tanpa node scrollable. Tata letak bergeser naik dari
   halaman email: cari kontrol dari teks/ID saat akan mengetuk.
+
+## Tahap 7 — Isi kata sandi, Kembali sekali (tes cloud no. 1)
+- Ketuk pusat kolom [342,477] membuka keyboard dan menutup bagian
+  bawah halaman; saran otomatis tidak diketuk. Kata sandi terisi dan
+  terverifikasi tepat 6 titik tersamar, tanpa koreksi otomatis.
+  Sesudah terisi area teks kolom menyempit menjadi [68,437][566,517]
+  karena ikon hapus (×) dan mata muncul di ujung kanan kolom.
+- Kembali sekali menutup keyboard, tetap di halaman kata sandi:
+  "english" [546,62][692,146], "Selamat datang kembali"
+  [96,200][533,254], baris email [40,282][680,362], label
+  [40,390][327,423], kolom 6 titik [68,437][566,517], tombol "MASUK"
+  [40,545][680,641] clickable/enabled tidak tertutup, tautan kode
+  verifikasi [40,669][376,716], bola panel 妻 [0,178][120,298].
+  Tanpa dialog. Tombol "MASUK" belum diketuk.
