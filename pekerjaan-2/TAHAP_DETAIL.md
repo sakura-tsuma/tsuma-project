@@ -259,3 +259,21 @@ bukan menebak.
   untuk tiap clone. Sesudahnya Tsuma 2 hanya memverifikasi hasil masuk
   dan mencatat status nomor itu, tidak melakukan tahap lain di dalam
   akun.
+
+## Tahap 8 — Klik "MASUK", tahap terakhir (terverifikasi)
+- Ketuk pusat "MASUK" [360,593] sekali. Dalam hitungan detik halaman
+  kata sandi berganti halaman utama VMOS Cloud yang sudah masuk,
+  dengan popup promo di atasnya. Tanpa error/captcha/kode verifikasi.
+  Ini tanda berhasil Pekerjaan 2: keluar dari alur login ke halaman
+  utama akun.
+- Halaman hasil teramati visual (dump tidak memberi node teks, halaman
+  dirender WebView): kartu promo putih di tengah "Limited-Time Top-Up
+  Bonus", tombol oranye "Recharge now" sekitar [360,940], tombol tutup
+  × sekitar [360,1040], latar halaman utama dengan "SUPPORT" dan ikon
+  kanan atas, kartu perangkat, navigasi bawah "Home" terpilih biru,
+  "Discover", "Mine" sekitar y=1200, bola panel 妻 di tepi kiri,
+  keyboard tertutup. Popup tidak diketuk/ditutup.
+- Alur lengkap satu clone: grid Clone App -> buka clone bernomor ->
+  izin notifikasi "Nanti saja" -> kebijakan "Setuju" -> isi email ->
+  Kembali tutup keyboard -> "MASUK / DAFTAR" -> isi kata sandi ->
+  Kembali tutup keyboard -> "MASUK" -> halaman utama akun = selesai.
