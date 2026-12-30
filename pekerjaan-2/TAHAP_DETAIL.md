@@ -285,3 +285,8 @@ bukan menebak.
   masa tunggu, tanpa error/captcha/kode. Gagal = tetap di halaman kata
   sandi dengan pesan error, atau muncul captcha/kode; dia berhenti
   menunggu anata, tidak mengklik ulang membabi buta.
+- Sambungan antar-nomor: sesudah satu clone selesai, Tsuma 2 membuka
+  Clone App lagi secara otomatis untuk nomor berikutnya sesuai pilihan
+  anata. Bila Clone App lambat dibuka, dia menunggu sampai grid clone
+  benar-benar tampil dan terverifikasi; bila cepat, dia langsung
+  mengerjakan nomor selanjutnya tanpa jeda yang tidak perlu.
