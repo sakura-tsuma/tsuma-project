@@ -228,3 +228,16 @@ bukan menebak.
   "MASUK / DAFTAR" [40,781][680,861] clickable/enabled dan tidak
   tertutup lagi, baris persetujuan [40,889][720,941] tercentang.
   Aturan otomatis Tsuma 2 terverifikasi di cloud.
+
+## Tahap 6 — Ketuk "MASUK / DAFTAR", halaman kata sandi
+- Dalam ~5 detik halaman kata sandi menetap, tanpa loading/error/
+  captcha. Judul "Selamat datang kembali" [96,200][533,254] menegaskan
+  akun yang sudah ada, bukan pendaftaran.
+- Baris email akun [40,282][680,362], label "Masukkan kata sandi Anda"
+  [40,390][327,423], kolom kata sandi placeholder sama
+  [68,437][616,517] pusat [342,477] dengan ikon mata di kanan, tombol
+  biru "MASUK" [40,545][680,641] pusat [360,593], tautan "Masuk dengan
+  Kode Verifikasi" [40,669][376,716], pemilih bahasa "english"
+  [546,62][692,146], bola panel 妻 [0,178][120,298]. Keyboard tertutup,
+  tanpa dialog, tanpa node scrollable. Tata letak bergeser naik dari
+  halaman email: cari kontrol dari teks/ID saat akan mengetuk.
