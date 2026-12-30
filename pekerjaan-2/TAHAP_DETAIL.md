@@ -185,3 +185,10 @@ bukan menebak.
   otomatis saat tahap isi kata sandi. Kata sandi tidak pernah masuk
   chat, catatan, Git, atau GitHub; disimpan terenkripsi di penyimpanan
   aman aplikasi dan ditampilkan tersamar saja.
+- Keputusan cara isi kolom email/kata sandi: utama lewat aksi
+  aksesibilitas tempel/isi teks langsung tanpa keyboard, lalu
+  verifikasi teks persis. Cadangan: ketuk kolom lalu tempel dari menu
+  tekan lama bila menu "Tempel" dikenali. Terakhir: mengetik.
+  Alasan: klik memunculkan keyboard yang menggeser tata letak dan
+  berisiko koreksi otomatis/saran; menu tekan lama posisinya berubah-
+  ubah. Cara langsung paling tidak membuat Tsuma salah sangka.
