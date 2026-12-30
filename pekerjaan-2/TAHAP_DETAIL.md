@@ -192,3 +192,7 @@ bukan menebak.
   Alasan: klik memunculkan keyboard yang menggeser tata letak dan
   berisiko koreksi otomatis/saran; menu tekan lama posisinya berubah-
   ubah. Cara langsung paling tidak membuat Tsuma salah sangka.
+- Aturan anata: saran otomatis yang muncul bersama keyboard di halaman
+  isi email/kata sandi tidak dihiraukan Tsuma 2; dia tahu itu hanya
+  saran, tidak pernah mengetuknya, dan tetap memverifikasi teks kolom
+  sama persis dengan yang seharusnya.
