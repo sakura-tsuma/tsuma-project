@@ -114,3 +114,8 @@ bukan menebak.
   di semua pekerjaan. Yang dipilih dan dikerjakan hanya clone bernomor.
   (Basic tetap hanya sumber internal penyalinan di Pekerjaan 1, bukan
   target pekerjaan.)
+- Keputusan anata: desain halaman Pekerjaan 2 menyesuaikan halaman
+  Pekerjaan 1 (kartu putih membulat, tema sakura krem/plum, tombol
+  merah muda, keadaan clone, pilihan, Mulai, Pause/Berhenti, status
+  terakhir, log kecil) dan kata-katanya layaknya seorang tsuma yang
+  menemani anata, bukan bahasa teknis kaku.
