@@ -164,3 +164,6 @@ bukan menebak.
   Baris dibagikan urut ke semua nomor terdeteksi dari terkecil;
   jumlah baris harus sama dengan jumlah nomor, kelebihan/kekurangan
   diperingatkan, dan pasangan nomor-email ditampilkan untuk diperiksa.
+- Keputusan anata: verifikasi format email hanya dari tanda "@" dan
+  ".com" saja. Email dianggap siap bila mengandung "@" dan berakhiran
+  ".com"; tidak ada pemeriksaan format lain yang menghalangi Mulai.
