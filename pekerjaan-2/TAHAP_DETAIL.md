@@ -196,3 +196,22 @@ bukan menebak.
   isi email/kata sandi tidak dihiraukan Tsuma 2; dia tahu itu hanya
   saran, tidak pernah mengetuknya, dan tetap memverifikasi teks kolom
   sama persis dengan yang seharusnya.
+
+## Tahap 4 — Isi email di halaman login (tes cloud no. 1)
+- Kolom email terverifikasi: resource-id et_email, placeholder
+  "Masukkan alamat email Anda", [40,661][680,753], checkbox persetujuan
+  tercentang. Ketuk pusat [360,707] memfokuskan kolom dan membuka
+  keyboard; tata letak bergeser naik, tombol "MASUK / DAFTAR" dan
+  bagian bawah tertutup keyboard (tetap ada di dump).
+- Pelajaran tes ADB: perintah input text tidak mendarat di clone
+  virtualisasi (kolom tetap placeholder); ketik per karakter mendarat
+  kecuali tanda "@" yang hilang dan harus disisipkan khusus. Email
+  akhir terverifikasi sama persis di dump, tanpa perubahan koreksi
+  otomatis. Tsuma 2 wajib memverifikasi teks kolom persis sesudah
+  mengisi dan tidak menganggap tempel pasti mendarat.
+- Bilah saran keyboard hanya ikon alat, tidak ada saran teks yang
+  terlihat; tidak ada saran yang diketuk. Aturan tetap: saran otomatis
+  diabaikan.
+- Keyboard dibiarkan terbuka karena belum pasti tombol Kembali di
+  clone virtualisasi hanya menutup keyboard atau ikut keluar halaman.
+  Tombol "MASUK / DAFTAR" belum diketuk; kata sandi belum dipakai.
