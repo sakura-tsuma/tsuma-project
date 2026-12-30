@@ -80,14 +80,27 @@ suara manis "aku menemanimu, anata". Salinan golden asli (hanya-baca) tersimpan 
   mesin/persepsi/aksi/UI tanpa mengubah perilaku.
 - Build release non-debug, kunci rilis sendiri, versioning disiplin,
   target SDK terkini, catatan rilis.
+- GitHub privat sebagai rumah Tsuma 2: setiap perbaikan masuk sebagai
+  commit tercatat, rilis diberi tag versi + APK + catatan perubahan,
+  sehingga bisa rollback. Keystore, kata sandi, dan token tidak pernah
+  masuk repo; penandatanganan dilakukan lokal atau lewat secrets aman.
 - Selesai bila: data user aman, update tidak memaksa uninstall, dan
   source enak dirawat bertahun-tahun.
 
 ## Fase 5 — Pekerjaan 2 dan seterusnya
-- Definisikan Pekerjaan 2 bersama anata (tujuan, target sah, aturan
-  berhenti, verifikasi), lalu pasang sebagai modul pekerjaan baru di
-  samping Pekerjaan 1 memakai pipeline yang sama:
+- Keputusan anata (2026-12-30): rancang Pekerjaan 2 dulu bersama anata
+  (tujuan, target sah, tahapan, aturan berhenti, verifikasi), baru
+  bangun Tsuma 2 secara menyeluruh dan detail sekalian — paritas fitur
+  dan desain asli, perbaikan error, kepintaran baru, dan Pekerjaan 2 —
+  bukan sepotong-sepotong. Pasang Pekerjaan 2 sebagai modul pekerjaan
+  baru di samping Pekerjaan 1 memakai pipeline yang sama:
   tangkap/baca → persepsi → keputusan → aksi → verifikasi → log.
+- Cara merancang Pekerjaan 2 (keputusan anata): anata membimbing
+  tahap demi tahap langsung di VSPhone cloud no. 1; Muse mencatat
+  detail persis tiap tahap — layar, teks/ID node, posisi relatif,
+  gambar templat, dan teks OCR — sekaligus kepintaran adaptasinya:
+  bila posisi berubah, Tsuma 2 mengenali dari banyak tanda (node,
+  templat, OCR, geometri relatif), bukan koordinat mati saja.
 - Setiap pekerjaan baru wajib punya: checklist izin, keadaan tunggu
   saat ragu, Pause/Berhenti, log terstruktur, dan uji regresi.
 - Selesai bila: menambah pekerjaan terasa seperti menambah modul,

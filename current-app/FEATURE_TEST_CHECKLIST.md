@@ -22,17 +22,17 @@ Tes lewat ADB bawaan VSPhone. Terakhir diperbarui 2026-12-29.
 - [x] Pengaturan: tema siang/malam, romaji/arti (dikembalikan seperti semula), tentang/versi 1.2
 - [x] Kutipan, sapaan menurut waktu, animasi sakura terlihat
 - [x] Kartu Pekerjaan 2 diketuk (placeholder hanya teks kartu, tanpa dialog)
-- [~] Sembunyikan panel bekerja, tetapi tombol Panel di aplikasi tidak memunculkan bola lagi dalam 3 percobaan (kemungkinan bug/kebingungan toggle; panel muncul lagi saat pekerjaan)
-- [~] Notifikasi panel tidak terlihat di shade (sesuai temuan: tanpa POST_NOTIFICATIONS/aksi)
+- [x] Sembunyikan panel: TERKONFIRMASI BUG bola tidak reliably kembali lewat tombol Panel
+- [x] Notifikasi panel: terkonfirmasi tidak terlihat di shade
 
 ## Laporan anata untuk dicek
 - [x] Kolom log: TERKONFIRMASI untuk "Log kecil pekerjaanku" di Pekerjaan 1 (TextView scrollable=false, swipe hanya menggeser halaman); halaman Riwayat bisa scroll normal
 
 ## Belum dicoba — butuh izin khusus anata
-- [ ] Mode periksa saja ("Periksa lagi") — belum dites terpisah; verifikasi sesudah pekerjaan terbukti
-- [ ] Validasi manual angka salah + saran koreksi (mengubah isian, dikembalikan)
+- [x] Mode periksa saja: lulus, memindai tanpa membuat clone, catatan sinkron
+- [x] Validasi manual: mulai sudah ada & rentang terbalik ditolak dengan saran; maksimum 40; lompatan 25–26 belum terkonfirmasi bersih
 - [x] Pekerjaan 1 berjalan sungguhan: Manual 17–17 membuat tepat VMOSCloud17, terverifikasi, berhenti di 17 (sekitar 5 detik)
-- [ ] Pause/Lanjut saat berjalan — belum teruji, pekerjaan selesai terlalu cepat (~5 detik)
-- [ ] Keadaan tunggu keputusan — tidak muncul pada tes ini
-- [ ] Pemulihan saat macet, lanjut setelah Aksesibilitas terhubung lagi
+- [ ] Pause/Lanjut saat berjalan — belum teruji, pekerjaan selesai terlalu cepat (~5 detik/clone)
+- [x] Keadaan tunggu keputusan: lulus pada skenario mismatch (hapus 17), saran tampil jelas; catatan: Ikuti saran sempat memperluas rentang jadi 17–18
+- [ ] Pemulihan Aksesibilitas hilang di tengah pekerjaan — belum teruji; temuan terkait: force-stop menghapus pengaktifan Aksesibilitas
 - [x] Mode panel selesai terlihat; mode berjalan sangat singkat, mode menunggu belum terlihat
