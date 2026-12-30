@@ -215,3 +215,8 @@ bukan menebak.
 - Keyboard dibiarkan terbuka karena belum pasti tombol Kembali di
   clone virtualisasi hanya menutup keyboard atau ikut keluar halaman.
   Tombol "MASUK / DAFTAR" belum diketuk; kata sandi belum dipakai.
+- Aturan anata: sesudah mengisi kolom, Tsuma menekan tombol Kembali
+  sekali secara otomatis untuk menutup keyboard, lalu memverifikasi
+  halaman tahap berikutnya sudah tidak tertutup dan isi kolom tetap
+  benar, sebelum lanjut. Bila keyboard tidak ditutup, tahap berikutnya
+  tertutup.
