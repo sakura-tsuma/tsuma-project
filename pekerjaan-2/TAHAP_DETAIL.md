@@ -126,3 +126,8 @@ bukan menebak.
   email yang akan dimasukkan Tsuma 2 ke kolom email halaman login
   VMOS Cloud. Email disimpan lokal, divalidasi formatnya, diisi
   otomatis lalu diverifikasi terbaca benar sebelum lanjut.
+- Keputusan anata: email berbeda untuk tiap nomor clone. Halaman
+  Pekerjaan 2 memetakan nomor -> email; Tsuma 2 mengisikan email yang
+  sesuai ke clone bernomor itu, memverifikasi terbaca benar, dan
+  mencatat statusnya per nomor. Nomor tanpa email membuat dia berhenti
+  bertanya, bukan memakai email nomor lain.
