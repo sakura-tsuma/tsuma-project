@@ -53,3 +53,22 @@ mencoba mengisinya.
 - Kepintaran adaptasi: kenali dialog dari judul + dua tombolnya
   (teks node, templat kartu, OCR), bukan posisi mati; keputusan
   Izinkan/Nanti saja mengikuti aturan anata (menunggu bimbingan).
+- Keputusan anata: dialog izin notifikasi dijawab "Nanti saja"
+  (tombol kiri), bukan "Izinkan". Ini aturan tahap ini untuk Tsuma 2.
+
+## Tahap 2 — Dialog izin notifikasi dijawab "Nanti saja"
+- Penting: posisi dialog BERGESER naik dari Tahap 1 (judul menjadi
+  [106,488][286,544], "Nanti saja" [106,670][353,766] pusat [230,718],
+  "Izinkan" [367,670][614,766]) padahal resolusi/densitas sama.
+  Tsuma 2 wajib mencari tombol dari teks/batas saat akan mengetuk,
+  bukan koordinat mati. Ketukan pada pusat terbaru berhasil.
+- Dalam ~3 detik dialog tertutup, halaman berikutnya menetap tanpa
+  loading/login di antaranya. Aktivitas stub virtualisasi yang sama.
+- Halaman berikutnya: dialog "Kebijakan Layanan dan Kebijakan Privasi"
+  [106,430][544,458], isi sambutan Ponsel Cloud dan penjelasan
+  perjanjian/kebijakan [106,472][614,740] (tautan biru di dalam satu
+  node teks), kartu putih di latar redup, tanpa scroll/input/checkbox/X,
+  bola panel 妻 [0,89][89,179].
+  - Tombol kiri "Batal" [106,754][353,850], pusat [230,802], terang
+  - Tombol kanan "Setuju" [367,754][614,850], pusat [490,802], biru
+- Keputusan Batal/Setuju menunggu bimbingan anata.
