@@ -110,3 +110,7 @@ nomor urut; dialog yang dikenal ditangani lapisan penyela di tahap
 mana pun; tahap opsional punya masa tunggu wajar lalu dilewati;
 dialog tak dikenal membuat dia berhenti menunggu keputusan anata,
 bukan menebak.
+- Keputusan anata: clone basic tanpa nomor TIDAK masuk pilihan/target
+  di semua pekerjaan. Yang dipilih dan dikerjakan hanya clone bernomor.
+  (Basic tetap hanya sumber internal penyalinan di Pekerjaan 1, bukan
+  target pekerjaan.)
