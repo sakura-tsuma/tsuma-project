@@ -1,0 +1,12 @@
+# APK dan hasil kerja besar tidak masuk Git
+*.apk
+reference-apk-analysis/work/
+current-app/work/
+tools/
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.gradle/
+build/
+app/build/
