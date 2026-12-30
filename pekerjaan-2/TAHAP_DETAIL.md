@@ -220,3 +220,11 @@ bukan menebak.
   halaman tahap berikutnya sudah tidak tertutup dan isi kolom tetap
   benar, sebelum lanjut. Bila keyboard tidak ditutup, tahap berikutnya
   tertutup.
+
+## Tahap 5 — Kembali sekali menutup keyboard (terverifikasi)
+- Kembali sekali menutup keyboard dan tetap di halaman login VMOS
+  Cloud, tidak keluar ke Clone App. Tata letak kembali seperti semula:
+  kolom email [40,661][680,753] isinya tetap persis, tombol
+  "MASUK / DAFTAR" [40,781][680,861] clickable/enabled dan tidak
+  tertutup lagi, baris persetujuan [40,889][720,941] tercentang.
+  Aturan otomatis Tsuma 2 terverifikasi di cloud.
