@@ -255,3 +255,7 @@ bukan menebak.
   [40,545][680,641] clickable/enabled tidak tertutup, tautan kode
   verifikasi [40,669][376,716], bola panel 妻 [0,178][120,298].
   Tanpa dialog. Tombol "MASUK" belum diketuk.
+- Keputusan anata: klik "MASUK" adalah tahap terakhir Pekerjaan 2
+  untuk tiap clone. Sesudahnya Tsuma 2 hanya memverifikasi hasil masuk
+  dan mencatat status nomor itu, tidak melakukan tahap lain di dalam
+  akun.
