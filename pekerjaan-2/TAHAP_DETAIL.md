@@ -119,3 +119,6 @@ bukan menebak.
   merah muda, keadaan clone, pilihan, Mulai, Pause/Berhenti, status
   terakhir, log kecil) dan kata-katanya layaknya seorang tsuma yang
   menemani anata, bukan bahasa teknis kaku.
+- Keputusan anata: kata-kata Jepang tetap ada di Pekerjaan 2 seperti
+  Tsuma sekarang: sapaan menurut waktu, kutipan Jepang yang berganti,
+  romaji dan arti mengikuti pengaturan, termasuk di halaman pekerjaan.
