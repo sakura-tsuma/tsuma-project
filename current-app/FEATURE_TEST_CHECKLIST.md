@@ -1,7 +1,7 @@
 # Tsuma v1.2 — Checklist Tes Fitur (VSPhone cloud no. 1)
 
 Lingkungan: Android 13, 720×1280, Clone App 4.2.0,
-clone VMOSCloud1–16 ada, berikutnya VMOSCloud17.
+clone awal VMOSCloud1–16, setelah tes pekerjaan VMOSCloud1–17 ada, berikutnya VMOSCloud18.
 Tes lewat ADB bawaan VSPhone. Terakhir diperbarui 2026-12-29.
 
 ## Sudah dilihat & dicoba langsung
@@ -16,23 +16,23 @@ Tes lewat ADB bawaan VSPhone. Terakhir diperbarui 2026-12-29.
       muncul lagi dengan keadaan sama saat balik ke layar utama
 
 ## Sudah dilihat dari bedah APK, belum dicoba langsung
-- [ ] Sambutan 4 langkah + checklist izinnya (buka ulang dari panel/pengaturan)
-- [ ] Tab Catatan: tambah, lihat, hapus catatan tes
-- [ ] Tab Riwayat + filter + log + salin log
-- [ ] Pengaturan: tema siang/malam, romaji/arti, ganti kata-kata, tentang/versi
-- [ ] Kutipan berganti, sapaan menurut waktu, animasi sakura
-- [ ] Kartu Pekerjaan 2 diketuk (pesan placeholder)
-- [ ] Tombol Sembunyikan panel + menampilkan lagi
-- [ ] Notifikasi panel foreground service
+- [x] Sambutan 4 langkah + checklist izinnya (Panel & Aksesibilitas terbaca Aktif)
+- [x] Tab Catatan: tambah, lihat, hapus catatan tes (lulus; ketikan ADB sempat ter-autocorrect keyboard)
+- [x] Tab Riwayat + filter (lulus); salin log belum terkonfirmasi lewat ADB (mungkin privasi clipboard Android)
+- [x] Pengaturan: tema siang/malam, romaji/arti (dikembalikan seperti semula), tentang/versi 1.2
+- [x] Kutipan, sapaan menurut waktu, animasi sakura terlihat
+- [x] Kartu Pekerjaan 2 diketuk (placeholder hanya teks kartu, tanpa dialog)
+- [~] Sembunyikan panel bekerja, tetapi tombol Panel di aplikasi tidak memunculkan bola lagi dalam 3 percobaan (kemungkinan bug/kebingungan toggle; panel muncul lagi saat pekerjaan)
+- [~] Notifikasi panel tidak terlihat di shade (sesuai temuan: tanpa POST_NOTIFICATIONS/aksi)
 
 ## Laporan anata untuk dicek
-- [ ] Kolom log sepertinya tidak bisa digeser/scroll (dilaporkan 2026-12-29)
+- [x] Kolom log: TERKONFIRMASI untuk "Log kecil pekerjaanku" di Pekerjaan 1 (TextView scrollable=false, swipe hanya menggeser halaman); halaman Riwayat bisa scroll normal
 
 ## Belum dicoba — butuh izin khusus anata
-- [ ] Mode periksa saja ("Periksa lagi") di Clone App — memindai tanpa membuat clone
+- [ ] Mode periksa saja ("Periksa lagi") — belum dites terpisah; verifikasi sesudah pekerjaan terbukti
 - [ ] Validasi manual angka salah + saran koreksi (mengubah isian, dikembalikan)
-- [ ] Pekerjaan 1 berjalan sungguhan membuat clone berikutnya (VMOSCloud17)
-- [ ] Pause/Lanjut/Berhenti saat pekerjaan berjalan
-- [ ] Keadaan tunggu keputusan saat catatan tidak cocok
+- [x] Pekerjaan 1 berjalan sungguhan: Manual 17–17 membuat tepat VMOSCloud17, terverifikasi, berhenti di 17 (sekitar 5 detik)
+- [ ] Pause/Lanjut saat berjalan — belum teruji, pekerjaan selesai terlalu cepat (~5 detik)
+- [ ] Keadaan tunggu keputusan — tidak muncul pada tes ini
 - [ ] Pemulihan saat macet, lanjut setelah Aksesibilitas terhubung lagi
-- [ ] Mode panel berjalan / menunggu / selesai
+- [x] Mode panel selesai terlihat; mode berjalan sangat singkat, mode menunggu belum terlihat

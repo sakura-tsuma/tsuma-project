@@ -20,7 +20,10 @@ aktif dalam satu waktu. Semua fitur dan desain Tsuma asli dipertahankan
 apa adanya di Tsuma 2; yang dibedakan hanya nama, paket, dan tanda ikon.
 Penambahan kepintaran dan Pekerjaan 2 tidak menghapus/mengubah fitur
 atau desain yang sudah ada, dan perubahan perilaku apa pun dimintakan
-persetujuan anata dulu. Salinan golden asli (hanya-baca) tersimpan di
+persetujuan anata dulu. Tema aslinya diterapkan penuh ke Tsuma 2:
+istri Jepang yang menemani — sakura, krem siang / ungu plum malam,
+bola pink 妻, kutipan Jepang–romaji–arti, sapaan menurut waktu, dan
+suara manis "aku menemanimu, anata". Salinan golden asli (hanya-baca) tersimpan di
 `original/Tsuma-v1.2-golden.apk`.
 
 ## Fase 0 — Hidupkan lagi source-nya
