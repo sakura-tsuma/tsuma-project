@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema jendela v1.2; tampilan di dalamnya dibangun programatis. -->
+    <style name="TsumaTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tsuma_bg</item>
+        <item name="android:colorAccent">@color/tsuma_accent</item>
+        <item name="android:statusBarColor">@color/tsuma_bg</item>
+        <item name="android:navigationBarColor">@color/tsuma_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

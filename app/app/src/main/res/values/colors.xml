@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Latar ikon adaptif, krem v1.2. -->
+    <color name="ic_launcher_background">#FFFFF8F3</color>
+    <!-- Palet siang "krem sakura" v1.2 (yang dipakai tema jendela). -->
+    <color name="tsuma_bg">#FFFFF8F3</color>
+    <color name="tsuma_accent">#FFE3A3B8</color>
+</resources>

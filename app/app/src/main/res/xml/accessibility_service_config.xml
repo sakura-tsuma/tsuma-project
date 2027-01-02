@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Mesin hanya memakai perubahan jendela untuk deteksi foreground; isi
+  layar dibaca lewat snapshot terjadwal saat pekerjaan berjalan.
+  typeAllMask lama membanjiri service/UI dengan event konten dan membuat
+  layar tidak pernah idle di cloud. Penyaringan panel sendiri/keyboard/
+  SystemUI tetap dilakukan di kode (TsumaService).
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_description"
+    android:notificationTimeout="250" />

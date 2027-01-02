@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tsuma 2</string>
+    <!-- Deskripsi jujur yang tampil di pengaturan Aksesibilitas Android. -->
+    <string name="accessibility_description">Tsuma 2 membaca isi layar dan mengetuk untukmu hanya saat pekerjaan yang kamu mulai sedang berjalan: membuat clone VMOSCloud di Clone App dan masuk ke akunmu di tiap clone. Tsuma 2 bekerja offline, tanpa internet, dan berhenti kapan pun kamu menekan Berhenti.</string>
+</resources>
